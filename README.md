@@ -42,3 +42,7 @@ The arrow stays on each book until it's in your bags. The route ends at the libr
 ## Credits
 
 Book locations and notes come from OneForAll by Smoergi (GPL-3.0-or-later).
+
+## Licence
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).

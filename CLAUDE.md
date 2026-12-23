@@ -10,7 +10,7 @@ The user's own addon, for WoW Forever only (16001). Many of their characters are
 
 ## Data
 
-- `Data.lua` was generated from OneForAll 6.20.0's `Data.lua` and is now kept by hand. OneForAll is GPL-3.0-or-later and its notes are copied, so a public release has to respect that.
+- `Data.lua` was generated from OneForAll 6.20.0's `Data.lua` and is now kept by hand. OneForAll is GPL-3.0-or-later and its notes are copied, so this addon is GPL-3.0-or-later too. Keep the credit in README.md.
 - OneForAll marks two books `not-in-forever` (A Luddite's Guide, The Liminal and the Arcane). They are left out.
 - Books on Map Forever has older positions for Magma or Lava? and Scourge. OneForAll's come from later player reports.
 - `level` below 20 and `town` are our own judgement, not game data. The game puts the whole first set at 20.
