@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Library Run
+## Notes: Collects the library books each character needs for its level's rewards on WoW Forever, routed by Shortest Path Forever.
+## Author: icouldonlygetthisname
+## Version: 0.1.0
+## Category: Quests
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## SavedVariables: LibraryRunDB
+## OptionalDeps: ShortestPathForever
+
+Data.lua
+Core.lua
+Route.lua
+Window.lua
