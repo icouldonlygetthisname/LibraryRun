@@ -6,7 +6,7 @@ The user's own addon, for WoW Forever only (16001). Many of their characters are
 
 - Collect only books of the character's level or lower, and only enough for the reward.
 - Split the books by faction and leave out the ones the other faction can't get.
-- Use Shortest Path Forever for the route.
+- Use Shortest Path Forever for the route. It is a required dependency in the .toc (since 0.1.1), so the no-Shortest-Path fallback in `Route.lua` is only a safety net.
 
 ## Data
 
@@ -28,6 +28,6 @@ The user's own addon, for WoW Forever only (16001). Many of their characters are
 
 - `lua tests/run.lua` from this folder (planning rules and stop order).
 - `luac -p` and lua-language-server as in the workspace CLAUDE.md.
-- Not tested in game yet (0.1.0, 2026-12-23).
+- Not tested in game yet (0.1.1, 2026-12-25).
 
 Deploy to `_forever_\Interface\AddOns\LibraryRun`, without `.git` and `tests`.

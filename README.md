@@ -31,7 +31,7 @@ The arrow stays on each book until it's in your bags. The route ends at the libr
 
 ## Needs
 
-**Shortest Path Forever** for travel times and the arrow. Without it, the stops are ordered by straight-line distance and only listed in chat.
+**[Shortest Path Forever](https://github.com/cjber/shortest-path-forever)** is required: it supplies the travel times and the arrow. Install and enable it too, or the game won't load Library Run.
 
 ## Limits
 
